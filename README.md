@@ -1,3 +1,17 @@
+# 📊 NetWatch Pro — Monitoramento de infraestrutura
+
+![Tecnologia](https://img.shields.io/badge/Tecnologia-React-blue) ![Contexto](https://img.shields.io/badge/Contexto-TypeScript-green) ![Resumo](https://img.shields.io/badge/Resumo-PT--BR-yellow)
+
+## 🎯 Visão geral
+
+Sistema de monitoramento de redes com interface web, análise de indicadores e recursos de administração. As capacidades descritas na documentação original não foram testadas nesta revisão.
+
+> Revisão exclusivamente documental. O conteúdo original, referências e créditos estão preservados abaixo. Instalação e funcionalidades não foram revalidadas.
+
+---
+
+## 📚 Documentação original
+
 # NetWatch Pro - Advanced Network Monitoring System
 
 ![NetWatch Pro](https://img.shields.io/badge/NetWatch-Pro-00ff88?style=for-the-badge&logo=shield&logoColor=white)
